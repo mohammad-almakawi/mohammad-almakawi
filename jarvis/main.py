@@ -3,7 +3,8 @@
 
 التشغيل:
     python main.py          # وضع الكتابة
-    python main.py --voice  # وضع الصوت (يحتاج حزم الصوت الاختيارية)
+    python main.py --voice            # وضع الصوت مع كلمة التنبيه «جارفس»
+    python main.py --voice --no-wake  # وضع الصوت دون كلمة تنبيه (يستمع لكل شيء)
 """
 import os
 import sys
@@ -18,6 +19,10 @@ from orchestrator import Jarvis  # noqa: E402
 COLORS = {"route": "\033[90m", "brain": "\033[96m", "tool": "\033[93m"}
 RESET = "\033[0m"
 EXIT_WORDS = {"exit", "quit", "خروج", "اخرج", "وداعا", "وداعاً"}
+
+# كلمات التنبيه: يبقى جارفس صامتاً حتى يسمع إحداها
+WAKE_WORDS = ("يا جارفس", "جارفس", "جارفيس", "جافس", "jarvis")
+WAKE_REPLY = "نعم سيدي؟"
 
 
 def show_event(kind: str, msg: str):
@@ -35,15 +40,36 @@ class Voice:
         self.recognizer = sr.Recognizer()
         self.tts = pyttsx3.init()
 
-    def listen(self) -> str:
+    def listen(self, quiet: bool = False) -> str:
         with self.sr.Microphone() as source:
-            print("🎙️  أستمع...")
+            if not quiet:
+                print("🎙️  أستمع...")
             self.recognizer.adjust_for_ambient_noise(source, duration=0.5)
             audio = self.recognizer.listen(source, phrase_time_limit=15)
         try:
             return self.recognizer.recognize_google(audio, language="ar-SA")
         except (self.sr.UnknownValueError, self.sr.RequestError):
             return ""
+
+    def wait_for_command(self) -> str:
+        """يستمع باستمرار حتى يسمع كلمة التنبيه، ثم يعيد الأمر الذي بعدها.
+        إن قلت «جارفس» وحدها، يرد «نعم سيدي؟» وينتظر أمرك."""
+        print("💤 بانتظار كلمة التنبيه «جارفس»...")
+        while True:
+            heard = self.listen(quiet=True)
+            if not heard:
+                continue
+            lower = heard.lower()
+            for w in WAKE_WORDS:
+                idx = lower.find(w)
+                if idx != -1:
+                    command = heard[idx + len(w):].strip(" ،,.!؟?")
+                    if command:
+                        return command
+                    print(f"جارفس ▸ {WAKE_REPLY}")
+                    self.say(WAKE_REPLY)
+                    return self.listen()
+            # سمع كلاماً دون كلمة التنبيه: يتجاهله
 
     def say(self, text: str):
         self.tts.say(text[:600])
@@ -52,6 +78,7 @@ class Voice:
 
 def main():
     voice = None
+    use_wake_word = "--no-wake" not in sys.argv
     if "--voice" in sys.argv:
         try:
             voice = Voice()
@@ -66,7 +93,10 @@ def main():
 
     while True:
         try:
-            request = voice.listen() if voice else input("أنت ▸ ").strip()
+            if voice:
+                request = voice.wait_for_command() if use_wake_word else voice.listen()
+            else:
+                request = input("أنت ▸ ").strip()
         except (KeyboardInterrupt, EOFError):
             print("\nإلى اللقاء.")
             break
