@@ -1,27 +1,110 @@
-### hey, I'm Mohammad.
+<div align="center">
 
-CS student in Amman. Most of what's here started as *"wait, how does that actually work?"*
-and turned into a weekend of breaking it, fixing it, and breaking it again.
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · mohammad-almakawi</sub></p>
+<h1>Mohammad Al-Makawi</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>CS student. I break things to understand them.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Amman, Jordan</sub></p>
+<p><a href="https://github.com/mohammad-almakawi">GitHub</a> &nbsp;·&nbsp; <a href="https://mohammad-almakawi.github.io/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/361537572?u=26a69d6410ededcaba7d83fe206ce6bdfdbda3cd&amp;v=4" width="180" alt="Mohammad Al-Makawi GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-Some of these repos are polished. Most aren't. That's kind of the point.
+<h2>What teams can evaluate quickly</h2>
 
-&nbsp;
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>19 contributions · 1 active days</p></td>
+</tr>
+</table>
 
-**currently**
-- finally setting up this account properly
-- learning Git the right way (instead of copy-pasting commands and hoping)
-- building small things just to see how they work
+<p><sub>CS student. I break things to understand them.</sub></p>
 
-**I mostly write**
-`Python` · `C++` · `Java` · `JavaScript` · a little bit of `SQL`
+<h2>Proof at a glance</h2>
 
-**rules I try to follow**
-1. read the error message. all of it.
-2. if it works and I don't know why, it doesn't work.
-3. commit before experimenting.
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>19</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-&nbsp;
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mohammad-almakawi"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohammad Al-Makawi GitHub proof metrics" />
+</picture></a>
+</p>
 
-say hi → [mo01.makawi@gmail.com](mailto:mo01.makawi@gmail.com)
+<h2>Selected work</h2>
 
-<sub>last updated Nov 2026. probably out of date by the time you read this.</sub>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&repos=mohammad-almakawi%2Fcpu-schedlab&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&repos=mohammad-almakawi%2Fcpu-schedlab&v=recruiter-projects-1&mode=dark" width="100%" alt="Mohammad Al-Makawi selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/mohammad-almakawi/cpu-schedlab">cpu-schedlab</a></h3>
+<p>CPU scheduling simulator (FCFS, SJF, SRTF, RR, Priority) — OS course project</p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/mohammad-almakawi/cpu-schedlab">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mohammad Al-Makawi technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center"><strong>Python</strong><br /><sub>58% of public code</sub></td>
+<td width="50%" align="center"><strong>HTML</strong><br /><sub>42% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mohammad-almakawi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F361537572%3Fu%3D26a69d6410ededcaba7d83fe206ce6bdfdbda3cd%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mohammad Al-Makawi contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/mohammad-almakawi">GitHub</a><br /><a href="https://mohammad-almakawi.github.io/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Mohammad Al-Makawi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mohammad-almakawi">GitSkins</a></sub></p>
